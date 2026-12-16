@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-15",
+    "numbers": [
+      10,
+      22,
+      24,
+      58,
+      60
+    ],
+    "special": 6,
+    "multiplier": null
+  },
+  {
     "date": "2026-12-11",
     "numbers": [
       10,
